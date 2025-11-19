@@ -1,0 +1,31 @@
+//////////////////////////////////////////////////////////
+//     CHECKPOINT – ANALYSE D’UNE PHRASE CARACTÈRE PAR CARACTÈRE
+//////////////////////////////////////////////////////////
+
+ALGORITHM analyse_phrase
+VAR
+    c : CHAR
+    longueur, mots, voyelles : INTEGER
+BEGIN
+    longueur := 0
+    mots := 1              // Une phrase contient au moins 1 mot
+    voyelles := 0
+
+    WRITE("Entrez une phrase terminée par un point : ")
+
+    REPEAT
+        READ(c)           // Lecture caractère par caractère
+
+        // Si ce n'est pas le point final, on compte
+        IF c <> '.' THEN
+            longueur := longueur + 1
+
+            // Compte des mots 
+            IF c = ' ' THEN
+                mots := mots + 1
+            END_IF
+
+            // Compte des voyelles minuscules ou majuscules
+            IF (c = 'a') OR (c = 'e') OR (c = 'i') OR (c = 'o') OR (c = 'u') OR
+               (c = 'A') OR (c = 'E') OR (c = 'I') OR (c = 'O') OR (c = 'U') THEN
+                voye
